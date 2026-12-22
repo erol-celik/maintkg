@@ -1,0 +1,553 @@
+{
+ "split": {
+  "train": 860,
+  "dev": 108,
+  "test": 108
+ },
+ "silver_records": 7000,
+ "methods": [
+  {
+   "entity": {
+    "p": 89.36,
+    "r": 60.52,
+    "f1": 72.16,
+    "tp": 210,
+    "fp": 25,
+    "fn": 137
+   },
+   "relation": {
+    "p": 41.12,
+    "r": 18.8,
+    "f1": 25.81,
+    "tp": 44,
+    "fp": 63,
+    "fn": 190
+   },
+   "entity_by_type": {
+    "Activity": {
+     "p": 96.67,
+     "r": 85.29,
+     "f1": 90.62,
+     "tp": 87,
+     "fp": 3,
+     "fn": 15
+    },
+    "PhysicalObject": {
+     "p": 81.65,
+     "r": 43.63,
+     "f1": 56.87,
+     "tp": 89,
+     "fp": 20,
+     "fn": 115
+    },
+    "Process": {
+     "p": 100.0,
+     "r": 83.33,
+     "f1": 90.91,
+     "tp": 5,
+     "fp": 0,
+     "fn": 1
+    },
+    "Property": {
+     "p": 100.0,
+     "r": 83.33,
+     "f1": 90.91,
+     "tp": 5,
+     "fp": 0,
+     "fn": 1
+    },
+    "State": {
+     "p": 92.31,
+     "r": 82.76,
+     "f1": 87.27,
+     "tp": 24,
+     "fp": 2,
+     "fn": 5
+    }
+   },
+   "relation_by_type": {
+    "contains": {
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 3
+    },
+    "hasAgent": {
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 8
+    },
+    "hasPart": {
+     "p": 51.72,
+     "r": 24.59,
+     "f1": 33.33,
+     "tp": 15,
+     "fp": 14,
+     "fn": 46
+    },
+    "hasPatient": {
+     "p": 38.67,
+     "r": 21.17,
+     "f1": 27.36,
+     "tp": 29,
+     "fp": 46,
+     "fn": 108
+    },
+    "hasProperty": {
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 1,
+     "fn": 5
+    },
+    "isA": {
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 2,
+     "fn": 20
+    }
+   },
+   "exact_records": 6,
+   "records": 108,
+   "key": "dictionary",
+   "name": "Dictionary + rules",
+   "trained_on": "train (860)",
+   "ms_per_record": 0.02,
+   "errors": {
+    "missed": 108,
+    "wrong boundary": 18,
+    "wrong boundary and type": 4,
+    "spurious": 2,
+    "wrong type": 1
+   }
+  },
+  {
+   "entity": {
+    "p": 73.37,
+    "r": 77.81,
+    "f1": 75.52,
+    "tp": 270,
+    "fp": 98,
+    "fn": 77
+   },
+   "relation": {
+    "p": 37.79,
+    "r": 49.57,
+    "f1": 42.88,
+    "tp": 116,
+    "fp": 191,
+    "fn": 118
+   },
+   "entity_by_type": {
+    "Activity": {
+     "p": 96.77,
+     "r": 88.24,
+     "f1": 92.31,
+     "tp": 90,
+     "fp": 3,
+     "fn": 12
+    },
+    "PhysicalObject": {
+     "p": 62.72,
+     "r": 70.1,
+     "f1": 66.2,
+     "tp": 143,
+     "fp": 85,
+     "fn": 61
+    },
+    "Process": {
+     "p": 100.0,
+     "r": 100.0,
+     "f1": 100.0,
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "Property": {
+     "p": 100.0,
+     "r": 83.33,
+     "f1": 90.91,
+     "tp": 5,
+     "fp": 0,
+     "fn": 1
+    },
+    "State": {
+     "p": 72.22,
+     "r": 89.66,
+     "f1": 80.0,
+     "tp": 26,
+     "fp": 10,
+     "fn": 3
+    }
+   },
+   "relation_by_type": {
+    "contains": {
+     "p": 100.0,
+     "r": 100.0,
+     "f1": 100.0,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    "hasAgent": {
+     "p": 37.5,
+     "r": 37.5,
+     "f1": 37.5,
+     "tp": 3,
+     "fp": 5,
+     "fn": 5
+    },
+    "hasPart": {
+     "p": 29.76,
+     "r": 40.98,
+     "f1": 34.48,
+     "tp": 25,
+     "fp": 59,
+     "fn": 36
+    },
+    "hasPatient": {
+     "p": 41.49,
+     "r": 56.93,
+     "f1": 48.0,
+     "tp": 78,
+     "fp": 110,
+     "fn": 59
+    },
+    "hasProperty": {
+     "p": 22.22,
+     "r": 40.0,
+     "f1": 28.57,
+     "tp": 2,
+     "fp": 7,
+     "fn": 3
+    },
+    "isA": {
+     "p": 33.33,
+     "r": 25.0,
+     "f1": 28.57,
+     "tp": 5,
+     "fp": 10,
+     "fn": 15
+    }
+   },
+   "exact_records": 24,
+   "records": 108,
+   "key": "logistic",
+   "name": "Logistic regression",
+   "trained_on": "train (860)",
+   "ms_per_record": 1.16,
+   "errors": {
+    "wrong type": 11,
+    "wrong boundary": 72,
+    "missed": 8,
+    "spurious": 6,
+    "wrong boundary and type": 9
+   }
+  },
+  {
+   "entity": {
+    "p": 83.75,
+    "r": 86.17,
+    "f1": 84.94,
+    "tp": 299,
+    "fp": 58,
+    "fn": 48
+   },
+   "relation": {
+    "p": 56.03,
+    "r": 67.52,
+    "f1": 61.24,
+    "tp": 158,
+    "fp": 124,
+    "fn": 76
+   },
+   "entity_by_type": {
+    "Activity": {
+     "p": 98.0,
+     "r": 96.08,
+     "f1": 97.03,
+     "tp": 98,
+     "fp": 2,
+     "fn": 4
+    },
+    "PhysicalObject": {
+     "p": 77.14,
+     "r": 79.41,
+     "f1": 78.26,
+     "tp": 162,
+     "fp": 48,
+     "fn": 42
+    },
+    "Process": {
+     "p": 100.0,
+     "r": 100.0,
+     "f1": 100.0,
+     "tp": 6,
+     "fp": 0,
+     "fn": 0
+    },
+    "Property": {
+     "p": 100.0,
+     "r": 83.33,
+     "f1": 90.91,
+     "tp": 5,
+     "fp": 0,
+     "fn": 1
+    },
+    "State": {
+     "p": 77.78,
+     "r": 96.55,
+     "f1": 86.15,
+     "tp": 28,
+     "fp": 8,
+     "fn": 1
+    }
+   },
+   "relation_by_type": {
+    "contains": {
+     "p": 100.0,
+     "r": 100.0,
+     "f1": 100.0,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    "hasAgent": {
+     "p": 50.0,
+     "r": 50.0,
+     "f1": 50.0,
+     "tp": 4,
+     "fp": 4,
+     "fn": 4
+    },
+    "hasPart": {
+     "p": 53.42,
+     "r": 63.93,
+     "f1": 58.21,
+     "tp": 39,
+     "fp": 34,
+     "fn": 22
+    },
+    "hasPatient": {
+     "p": 57.39,
+     "r": 73.72,
+     "f1": 64.54,
+     "tp": 101,
+     "fp": 75,
+     "fn": 36
+    },
+    "hasProperty": {
+     "p": 71.43,
+     "r": 100.0,
+     "f1": 83.33,
+     "tp": 5,
+     "fp": 2,
+     "fn": 0
+    },
+    "isA": {
+     "p": 40.0,
+     "r": 30.0,
+     "f1": 34.29,
+     "tp": 6,
+     "fp": 9,
+     "fn": 14
+    }
+   },
+   "exact_records": 40,
+   "records": 108,
+   "key": "logistic_silver",
+   "name": "Logistic regression + silver",
+   "trained_on": "train + silver (7,860)",
+   "ms_per_record": 1.13,
+   "errors": {
+    "wrong boundary": 43,
+    "wrong boundary and type": 7,
+    "spurious": 4,
+    "wrong type": 4,
+    "missed": 4
+   }
+  },
+  {
+   "entity": {
+    "p": 82.39,
+    "r": 83.57,
+    "f1": 82.98,
+    "tp": 290,
+    "fp": 62,
+    "fn": 57
+   },
+   "relation": {
+    "p": 52.07,
+    "r": 53.85,
+    "f1": 52.94,
+    "tp": 126,
+    "fp": 116,
+    "fn": 108
+   },
+   "entity_by_type": {
+    "Activity": {
+     "p": 99.01,
+     "r": 98.04,
+     "f1": 98.52,
+     "tp": 100,
+     "fp": 1,
+     "fn": 2
+    },
+    "PhysicalObject": {
+     "p": 73.79,
+     "r": 74.51,
+     "f1": 74.15,
+     "tp": 152,
+     "fp": 54,
+     "fn": 52
+    },
+    "Process": {
+     "p": 66.67,
+     "r": 66.67,
+     "f1": 66.67,
+     "tp": 4,
+     "fp": 2,
+     "fn": 2
+    },
+    "Property": {
+     "p": 66.67,
+     "r": 100.0,
+     "f1": 80.0,
+     "tp": 6,
+     "fp": 3,
+     "fn": 0
+    },
+    "State": {
+     "p": 93.33,
+     "r": 96.55,
+     "f1": 94.92,
+     "tp": 28,
+     "fp": 2,
+     "fn": 1
+    }
+   },
+   "relation_by_type": {
+    "contains": {
+     "p": 25.0,
+     "r": 66.67,
+     "f1": 36.36,
+     "tp": 2,
+     "fp": 6,
+     "fn": 1
+    },
+    "hasAgent": {
+     "p": 28.57,
+     "r": 25.0,
+     "f1": 26.67,
+     "tp": 2,
+     "fp": 5,
+     "fn": 6
+    },
+    "hasPart": {
+     "p": 54.55,
+     "r": 39.34,
+     "f1": 45.71,
+     "tp": 24,
+     "fp": 20,
+     "fn": 37
+    },
+    "hasPatient": {
+     "p": 67.63,
+     "r": 68.61,
+     "f1": 68.12,
+     "tp": 94,
+     "fp": 45,
+     "fn": 43
+    },
+    "hasProperty": {
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 8,
+     "fn": 5
+    },
+    "isA": {
+     "p": 11.11,
+     "r": 20.0,
+     "f1": 14.29,
+     "tp": 4,
+     "fp": 32,
+     "fn": 16
+    }
+   },
+   "exact_records": 44,
+   "records": 108,
+   "key": "llm",
+   "name": "Local LLM (Qwen3 8B, 8-shot)",
+   "trained_on": "8 similar train examples per record",
+   "ms_per_record": 2455.5,
+   "errors": {
+    "spurious": 8,
+    "wrong boundary": 50,
+    "wrong boundary and type": 2,
+    "missed": 2,
+    "wrong type": 2
+   }
+  }
+ ],
+ "paper": {
+  "spert": {
+   "name": "SpERT (paper)",
+   "entity_f1": 87.39,
+   "relation_f1": 67.07
+  },
+  "spert_silver": {
+   "name": "SpERT + silver (paper)",
+   "entity_f1": 89.47,
+   "relation_f1": 72.38
+  }
+ },
+ "learning_curve": [
+  {
+   "train_records": 25,
+   "entity_f1": 58.17,
+   "relation_f1": 18.71,
+   "runs": 3
+  },
+  {
+   "train_records": 50,
+   "entity_f1": 61.38,
+   "relation_f1": 23.7,
+   "runs": 3
+  },
+  {
+   "train_records": 100,
+   "entity_f1": 64.6,
+   "relation_f1": 27.18,
+   "runs": 3
+  },
+  {
+   "train_records": 200,
+   "entity_f1": 70.63,
+   "relation_f1": 34.74,
+   "runs": 3
+  },
+  {
+   "train_records": 400,
+   "entity_f1": 73.49,
+   "relation_f1": 40.16,
+   "runs": 3
+  },
+  {
+   "train_records": 860,
+   "entity_f1": 75.52,
+   "relation_f1": 42.88,
+   "runs": 1
+  }
+ ],
+ "created": "2026-12-09 12:48"
+}

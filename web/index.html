@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaintKG — A map built from maintenance notes</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="map.css">
+</head>
+<body data-mode="start">
+<canvas id="map" role="img" aria-label="Map of the equipment mentioned in the notes. Larger dots appear in more notes."></canvas>
+<div id="cards" aria-hidden="true"></div>
+
+<header>
+  <div class="brand">MaintKG</div>
+  <div class="count"><b id="count">0</b> <span>maintenance notes</span><i id="added" hidden></i></div>
+  <nav>
+    <button type="button" id="whole" hidden>Whole map</button>
+    <button type="button" id="reset" hidden>Reset</button>
+    <button type="button" id="replay">Replay</button>
+    <a href="details.html">Details</a>
+  </nav>
+</header>
+
+<section id="start">
+  <h1>8,076 repair notes.<br>One map.</h1>
+  <p>After every repair, a technician writes a few words. Here is what a computer finds when it reads them all.</p>
+  <div><button type="button" class="main" id="play">Start</button><button type="button" id="skip-start">Go straight to the map</button></div>
+</section>
+<button type="button" id="skip">Skip</button>
+
+<section id="dock" aria-label="Add a note">
+  <p id="sentence"></p>
+  <p id="answer" role="status"></p>
+  <form id="form">
+    <label for="note" class="sr">Maintenance note</label>
+    <input id="note" type="text" maxlength="300" autocomplete="off" spellcheck="false" placeholder="Write a repair note, e.g. hydraulic hose blown on loader, replaced">
+    <button type="submit" class="main" id="add">Add to map</button>
+  </form>
+  <ul id="chips" aria-label="Example notes"></ul>
+</section>
+<script>if (location.protocol === "file:") document.write('<script src="data/bundle.js"><\/script>');</script>
+<script src="map.js"></script>
+</body>
+</html>

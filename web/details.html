@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaintKG — Details</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="index.html">← MaintKG map</a>
+    <nav aria-label="Sections">
+      <a href="#try"><span class="num">01</span>Try it</a>
+      <a href="#graph"><span class="num">02</span>Graph</a>
+      <a href="#benchmark"><span class="num">03</span>Accuracy</a>
+      <a href="#data"><span class="num">04</span>Data</a>
+    </nav>
+    <span class="status" id="status" role="status"><i></i><span>Checking local model…</span></span>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="top">
+  <p class="eyebrow">Data mining project</p>
+  <h1>From messy work orders to a maintenance knowledge graph</h1>
+  <p class="lead">Technicians write short notes like <q>replace blown implement hose</q>. We pull out what each note mentions and how those things relate, build a knowledge graph from 8,076 real work orders, and measure how accurate the extraction is.</p>
+  <ol class="pipeline" aria-label="Pipeline">
+    <li><span class="step">Work order</span><span class="eg">replace blown implement hose</span></li>
+    <li><span class="step">Entities</span><span class="eg"><b class="t-A">replace</b> <b class="t-S">blown</b> <b class="t-O">implement hose</b></span></li>
+    <li><span class="step">Relations</span><span class="eg">replace <em>hasPatient</em> implement hose</span></li>
+    <li><span class="step">Graph</span><span class="eg">hose: blown → replace (24 records)</span></li>
+  </ol>
+  <dl class="kpis" id="kpis"></dl>
+  <p class="cta"><a class="btn" href="#try">Try a work order</a></p>
+</section>
+
+<section class="sec" id="try" aria-labelledby="h-try">
+  <div class="wrap">
+    <header class="sec-head"><span class="num">01</span><h2 id="h-try">Try a work order</h2>
+      <p>Type a note the way a technician would. The system finds what it mentions, places it in the knowledge graph and tells you what was done before.</p></header>
+    <form class="card analyze-form" id="try-form">
+      <label for="try-input">Work order</label>
+      <div class="row">
+        <input id="try-input" type="text" maxlength="300" placeholder="e.g. hydraulic hose blown on loader, replaced" autocomplete="off">
+        <button class="btn" type="submit">Analyze</button>
+      </div>
+      <div class="examples"><span class="small muted">Examples</span><ul class="chips" id="try-examples"></ul></div>
+      <p class="small muted" id="try-help"></p>
+    </form>
+    <div id="try-out" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec" id="graph" aria-labelledby="h-graph">
+  <div class="wrap">
+    <header class="sec-head"><span class="num">02</span><h2 id="h-graph">Explore the graph</h2>
+      <p id="graph-lead">Built from all 8,076 annotated records (1,076 gold + 7,000 silver). Pick a piece of equipment.</p></header>
+    <div class="graph-layout">
+      <aside class="card picker">
+        <label for="object-search">Find equipment</label>
+        <input id="object-search" type="search" list="object-list" placeholder="e.g. hose, engine, pump" autocomplete="off">
+        <datalist id="object-list"></datalist>
+        <p class="small muted">Most mentioned</p>
+        <ul class="chips" id="top-objects"></ul>
+      </aside>
+      <figure class="card ego">
+        <figcaption id="ego-title"></figcaption>
+        <div id="ego"></div>
+      </figure>
+      <aside class="card detail" id="object-detail"></aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="benchmark" aria-labelledby="h-bench">
+  <div class="wrap">
+    <header class="sec-head"><span class="num">03</span><h2 id="h-bench">How accurate is it?</h2>
+      <p>Measured on 108 held-out work orders annotated by maintenance experts, comparing three methods. An entity counts only if its span and type are both right; a relation only if its type and both spans are right.</p></header>
+    <div class="card table-card"><div class="scroll"><table class="results" id="results-table"></table></div>
+      <p class="note" id="results-note"></p></div>
+    <div class="grid two">
+      <figure class="card"><figcaption>F1 on the test set</figcaption><div id="chart-f1"></div>
+        <details><summary>Show as table</summary><div id="table-f1"></div></details></figure>
+      <figure class="card"><figcaption>Learning curve · logistic regression, test F1 vs. training records</figcaption><div id="chart-curve"></div>
+        <details><summary>Show as table</summary><div id="table-curve"></div></details></figure>
+    </div>
+    <div class="grid two">
+      <figure class="card"><figcaption>Entity F1 by type</figcaption><div id="type-matrix"></div></figure>
+      <figure class="card"><figcaption>Where entity errors come from</figcaption><div id="chart-errors"></div>
+        <details><summary>Show as table</summary><div id="table-errors"></div></details></figure>
+    </div>
+    <div class="takeaways" id="takeaways"></div>
+  </div>
+</section>
+
+<section class="sec" id="data" aria-labelledby="h-data">
+  <div class="wrap">
+    <header class="sec-head"><span class="num">04</span><h2 id="h-data">The data</h2>
+      <p>MaintIE: real work orders from mining equipment, annotated by two maintenance experts (LREC-COLING 2024, MIT licence).</p></header>
+    <div class="grid data-grid">
+      <article class="card example-card">
+        <div class="card-head">
+          <h3>One annotated record</h3>
+          <button class="btn ghost" id="next-example" type="button">Next example</button>
+        </div>
+        <div class="ann-host" id="example"></div>
+        <ul class="legend" id="legend" aria-label="Entity types"></ul>
+      </article>
+      <dl class="facts" id="facts"></dl>
+    </div>
+    <div class="grid two">
+      <figure class="card"><figcaption>Entities in the gold set, by type</figcaption><div id="chart-entities"></div></figure>
+      <figure class="card"><figcaption>Relations in the gold set, by type</figcaption><div id="chart-relations"></div></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Data:</b> MaintIE (Bikaun et al., LREC-COLING 2024), MIT licence. The local model is Qwen3 8B through Ollama, temperature 0, answers cached.</p>
+  </div>
+</footer>
+<script>if (location.protocol === "file:") document.write('<script src="data/bundle.js"><\/script>');</script>
+<script src="app.js"></script>
+</body>
+</html>

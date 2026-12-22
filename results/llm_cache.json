@@ -1,0 +1,4386 @@
+{
+"qwen3:8b|8|contamination alarm coming up": {
+"entities": [
+{
+"text": "contamination",
+"type": "PhysicalObject"
+},
+{
+"text": "alarm",
+"type": "PhysicalObject"
+},
+{
+"text": "coming up",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|contamination alarm on": {
+"entities": [
+{
+"text": "contamination",
+"type": "PhysicalObject"
+},
+{
+"text": "alarm",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|crack repairs left hand window frame": {
+"entities": [
+{
+"text": "crack",
+"type": "Property"
+},
+{
+"text": "window frame",
+"type": "PhysicalObject"
+},
+{
+"text": "frame",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasProperty"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|cracked power point in cabin": {
+"entities": [
+{
+"text": "cracked",
+"type": "State"
+},
+{
+"text": "power point",
+"type": "PhysicalObject"
+},
+{
+"text": "cabin",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasProperty"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|dry cell not working properly <id>": {
+"entities": [
+{
+"text": "dry cell",
+"type": "PhysicalObject"
+},
+{
+"text": "not working",
+"type": "State"
+},
+{
+"text": "properly",
+"type": "Property"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|deisolate fire suppression from maintenance": {
+"entities": [
+{
+"text": "deisolate",
+"type": "Activity"
+},
+{
+"text": "fire suppression",
+"type": "PhysicalObject"
+},
+{
+"text": "maintenance",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|depth counter unserviceable": {
+"entities": [
+{
+"text": "depth counter",
+"type": "PhysicalObject"
+},
+{
+"text": "unserviceable",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|diagnose / repair right hand scoreboard not working": {
+"entities": [
+{
+"text": "diagnose",
+"type": "Activity"
+},
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "right hand",
+"type": "PhysicalObject"
+},
+{
+"text": "scoreboard",
+"type": "PhysicalObject"
+},
+{
+"text": "not working",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 4,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 4,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|diode / rectifier repairs": {
+"entities": [
+{
+"text": "diode",
+"type": "PhysicalObject"
+},
+{
+"text": "rectifier",
+"type": "PhysicalObject"
+},
+{
+"text": "repairs",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|disable and reset limits for rope change": {
+"entities": [
+{
+"text": "disable",
+"type": "Activity"
+},
+{
+"text": "reset",
+"type": "Activity"
+},
+{
+"text": "limits",
+"type": "PhysicalObject"
+},
+{
+"text": "rope change",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|disable fire suppression - start of shift": {
+"entities": [
+{
+"text": "disable",
+"type": "Activity"
+},
+{
+"text": "fire suppression",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|disconnect / isolate batteries": {
+"entities": [
+{
+"text": "disconnect",
+"type": "Activity"
+},
+{
+"text": "isolate",
+"type": "Activity"
+},
+{
+"text": "batteries",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|disconnect audible alarm": {
+"entities": [
+{
+"text": "disconnect",
+"type": "Activity"
+},
+{
+"text": "audible alarm",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|disconnect generator cable": {
+"entities": [
+{
+"text": "disconnect",
+"type": "Activity"
+},
+{
+"text": "generator",
+"type": "PhysicalObject"
+},
+{
+"text": "cable",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|disconnect motor and reconnect new motor": {
+"entities": [
+{
+"text": "disconnect",
+"type": "Activity"
+},
+{
+"text": "reconnect",
+"type": "Activity"
+},
+{
+"text": "motor",
+"type": "PhysicalObject"
+},
+{
+"text": "new motor",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|disconnect motor for fitters to remove": {
+"entities": [
+{
+"text": "disconnect",
+"type": "Activity"
+},
+{
+"text": "motor",
+"type": "PhysicalObject"
+},
+{
+"text": "fitters",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|disconnect rear motors <num> and <num>": {
+"entities": [
+{
+"text": "disconnect",
+"type": "Activity"
+},
+{
+"text": "rear motors",
+"type": "PhysicalObject"
+},
+{
+"text": "motors",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|<sensitive> depth counter not working": {
+"entities": [
+{
+"text": "depth counter",
+"type": "PhysicalObject"
+},
+{
+"text": "not working",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|dust flap on cabin side of mast needs extending": {
+"entities": [
+{
+"text": "dust",
+"type": "PhysicalObject"
+},
+{
+"text": "flap",
+"type": "PhysicalObject"
+},
+{
+"text": "cabin",
+"type": "PhysicalObject"
+},
+{
+"text": "mast",
+"type": "PhysicalObject"
+},
+{
+"text": "needs",
+"type": "State"
+},
+{
+"text": "extending",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 4,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 4,
+"tail": 5,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|electric propel siren not working": {
+"entities": [
+{
+"text": "electric propel siren",
+"type": "PhysicalObject"
+},
+{
+"text": "not working",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|earth wire broken on bottom of radiator": {
+"entities": [
+{
+"text": "earth wire",
+"type": "PhysicalObject"
+},
+{
+"text": "broken",
+"type": "State"
+},
+{
+"text": "radiator",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 0,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|engine oil sample": {
+"entities": [
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "sample",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 0,
+"type": "contains"
+}
+]
+},
+"qwen3:8b|8|engine calibration": {
+"entities": [
+{
+"text": "calibration",
+"type": "Activity"
+},
+{
+"text": "engine",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|engine oil blender running constantly": {
+"entities": [
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "blender",
+"type": "PhysicalObject"
+},
+{
+"text": "running",
+"type": "Process"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 1,
+"type": "contains"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasAgent"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|engine oil samples": {
+"entities": [
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "samples",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 1,
+"type": "contains"
+}
+]
+},
+"qwen3:8b|8|<sensitive> repair rock breaker on bucket": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "rock breaker",
+"type": "PhysicalObject"
+},
+{
+"text": "bucket",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|equipment damaged ( terminal box )": {
+"entities": [
+{
+"text": "equipment",
+"type": "PhysicalObject"
+},
+{
+"text": "damaged",
+"type": "State"
+},
+{
+"text": "terminal box",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 0,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|fit and wire warning beacon": {
+"entities": [
+{
+"text": "fit",
+"type": "Activity"
+},
+{
+"text": "wire",
+"type": "PhysicalObject"
+},
+{
+"text": "warning",
+"type": "State"
+},
+{
+"text": "beacon",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|fit audible alarm to grease timer": {
+"entities": [
+{
+"text": "fit",
+"type": "Activity"
+},
+{
+"text": "audible alarm",
+"type": "PhysicalObject"
+},
+{
+"text": "grease timer",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|re-gas and calibrate struts": {
+"entities": [
+{
+"text": "re-gas",
+"type": "Activity"
+},
+{
+"text": "calibrate",
+"type": "Activity"
+},
+{
+"text": "struts",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|remove and replace expansion tank": {
+"entities": [
+{
+"text": "remove",
+"type": "Activity"
+},
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "expansion tank",
+"type": "PhysicalObject"
+},
+{
+"text": "tank",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|remove unserviceable air separator": {
+"entities": [
+{
+"text": "remove",
+"type": "Activity"
+},
+{
+"text": "unserviceable",
+"type": "State"
+},
+{
+"text": "air separator",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|remove welder": {
+"entities": [
+{
+"text": "remove",
+"type": "Activity"
+},
+{
+"text": "welder",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair crack in right hand side of rear cross member": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "crack",
+"type": "Property"
+},
+{
+"text": "right hand side",
+"type": "Property"
+},
+{
+"text": "rear cross member",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasProperty"
+},
+{
+"head": 3,
+"tail": 1,
+"type": "hasProperty"
+}
+]
+},
+"qwen3:8b|8|repair <num> V power point": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "<num> V power point",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair air leak at air tank safety valve": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "air leak",
+"type": "Process"
+},
+{
+"text": "air tank",
+"type": "PhysicalObject"
+},
+{
+"text": "safety valve",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "hasAgent"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair and replace chain guide": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "chain",
+"type": "PhysicalObject"
+},
+{
+"text": "guide",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair cabin flooring": {
+"entities": [
+{
+"text": "cabin",
+"type": "PhysicalObject"
+},
+{
+"text": "flooring",
+"type": "PhysicalObject"
+},
+{
+"text": "repair",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair chassis crack at right hand rear cross member": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "chassis",
+"type": "PhysicalObject"
+},
+{
+"text": "crack",
+"type": "Property"
+},
+{
+"text": "cross member",
+"type": "PhysicalObject"
+},
+{
+"text": "right hand rear",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 4,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasProperty"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|repair crack in rear cross member": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "crack",
+"type": "Property"
+},
+{
+"text": "rear cross member",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasProperty"
+}
+]
+},
+"qwen3:8b|8|repair crack on left hand front heat shield": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "crack",
+"type": "Property"
+},
+{
+"text": "left hand front heat shield",
+"type": "PhysicalObject"
+},
+{
+"text": "heat shield",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasProperty"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|repair cracked baffle in hydraulic tank": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "cracked",
+"type": "State"
+},
+{
+"text": "baffle",
+"type": "PhysicalObject"
+},
+{
+"text": "hydraulic tank",
+"type": "PhysicalObject"
+},
+{
+"text": "tank",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "isA"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair cracked roof skin left hand side exhaust": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "cracked",
+"type": "State"
+},
+{
+"text": "roof",
+"type": "PhysicalObject"
+},
+{
+"text": "skin",
+"type": "PhysicalObject"
+},
+{
+"text": "left hand side",
+"type": "PhysicalObject"
+},
+{
+"text": "exhaust",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "hasPart"
+},
+{
+"head": 4,
+"tail": 5,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair cracks in mast cross braces": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "cracks",
+"type": "Property"
+},
+{
+"text": "mast cross braces",
+"type": "PhysicalObject"
+},
+{
+"text": "braces",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasProperty"
+}
+]
+},
+"qwen3:8b|8|repair door frame": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "door",
+"type": "PhysicalObject"
+},
+{
+"text": "frame",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair earth terminal on air conditioner compressor": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "earth terminal",
+"type": "PhysicalObject"
+},
+{
+"text": "air conditioner",
+"type": "PhysicalObject"
+},
+{
+"text": "compressor",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair expansion tank and hood": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "expansion tank",
+"type": "PhysicalObject"
+},
+{
+"text": "tank",
+"type": "PhysicalObject"
+},
+{
+"text": "hood",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+},
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair faulty safety valve": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "faulty",
+"type": "State"
+},
+{
+"text": "safety valve",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair filtration unit": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "filtration unit",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair left hand scoreboard base cracked": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "scoreboard base",
+"type": "PhysicalObject"
+},
+{
+"text": "cracked",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair leak in pilot valve solenoid": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "leak",
+"type": "Process"
+},
+{
+"text": "pilot valve solenoid",
+"type": "PhysicalObject"
+},
+{
+"text": "solenoid",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "isA"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|repair monitor": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "monitor",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair rear canopy": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "canopy",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair rear junction box on tank": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "junction box",
+"type": "PhysicalObject"
+},
+{
+"text": "tank",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|repair smart meter": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "smart meter",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair smart meter hinge": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "smart meter",
+"type": "PhysicalObject"
+},
+{
+"text": "hinge",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair transformer - quote number <num>": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "transformer",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair two-way radio speaker": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "two-way radio",
+"type": "PhysicalObject"
+},
+{
+"text": "speaker",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|repair water / oil separator on hydraulic tank": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "water",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "separator",
+"type": "PhysicalObject"
+},
+{
+"text": "hydraulic tank",
+"type": "PhysicalObject"
+},
+{
+"text": "tank",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 4,
+"type": "hasPatient"
+},
+{
+"head": 4,
+"tail": 5,
+"type": "isA"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "contains"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "contains"
+}
+]
+},
+"qwen3:8b|8|repair wiring at fan resistor": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "wiring",
+"type": "PhysicalObject"
+},
+{
+"text": "fan",
+"type": "PhysicalObject"
+},
+{
+"text": "resistor",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|repair wiring etc at engine junction box": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "wiring",
+"type": "PhysicalObject"
+},
+{
+"text": "engine junction box",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|repair worn centrifuge filter": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "centrifuge filter",
+"type": "PhysicalObject"
+},
+{
+"text": "filter",
+"type": "PhysicalObject"
+},
+{
+"text": "worn",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace o-ring on centrifuge filter": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "o-ring",
+"type": "PhysicalObject"
+},
+{
+"text": "centrifuge",
+"type": "PhysicalObject"
+},
+{
+"text": "filter",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 1,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace air conditioner louver": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "air conditioner",
+"type": "PhysicalObject"
+},
+{
+"text": "louver",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace all pump chip indicator cables": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "pump",
+"type": "PhysicalObject"
+},
+{
+"text": "chip indicator",
+"type": "PhysicalObject"
+},
+{
+"text": "cables",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPart"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace alternator earth wire": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "alternator",
+"type": "PhysicalObject"
+},
+{
+"text": "earth wire",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace auxilliary inverter": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "auxilliary inverter",
+"type": "PhysicalObject"
+},
+{
+"text": "inverter",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace breakout dies": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "breakout dies",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace broken earth terminal": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "earth terminal",
+"type": "PhysicalObject"
+},
+{
+"text": "broken",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace brushes on condenser fan": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "brushes",
+"type": "PhysicalObject"
+},
+{
+"text": "condenser",
+"type": "PhysicalObject"
+},
+{
+"text": "fan",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace cabin air conditioner cover and louver": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "cabin",
+"type": "PhysicalObject"
+},
+{
+"text": "air conditioner",
+"type": "PhysicalObject"
+},
+{
+"text": "cover",
+"type": "PhysicalObject"
+},
+{
+"text": "louver",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 4,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 4,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace CAES data cable": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "CAES data cable",
+"type": "PhysicalObject"
+},
+{
+"text": "data cable",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace chip indicators ( leaking )": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "chip indicators",
+"type": "PhysicalObject"
+},
+{
+"text": "leaking",
+"type": "Process"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|replace cracked glass in entry door": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "cracked",
+"type": "State"
+},
+{
+"text": "glass",
+"type": "PhysicalObject"
+},
+{
+"text": "entry door",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace cracked water separator": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "cracked",
+"type": "State"
+},
+{
+"text": "water separator",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace die": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "die",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace dies <id>": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "dies",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace diode and heat sink": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "diode",
+"type": "PhysicalObject"
+},
+{
+"text": "heat sink",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace engine oil centrifuge see attachment": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "centrifuge",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "contains"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "contains"
+}
+]
+},
+"qwen3:8b|8|replace fridge power supply": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "fridge",
+"type": "PhysicalObject"
+},
+{
+"text": "power supply",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace gel cell batteries": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "gel cell",
+"type": "PhysicalObject"
+},
+{
+"text": "batteries",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace heat sink": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "heat sink",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace inductor in auxilliary blower assembly": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "inductor",
+"type": "PhysicalObject"
+},
+{
+"text": "auxilliary blower assembly",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace inverter batteries": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "inverter",
+"type": "PhysicalObject"
+},
+{
+"text": "batteries",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace left hand front signal lamp": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "signal lamp",
+"type": "PhysicalObject"
+},
+{
+"text": "lamp",
+"type": "PhysicalObject"
+},
+{
+"text": "left hand front",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "isA"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace left hand slew pump contamination switch": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "slew pump",
+"type": "PhysicalObject"
+},
+{
+"text": "contamination switch",
+"type": "PhysicalObject"
+},
+{
+"text": "switch",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace main electrical isolator": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "main electrical isolator",
+"type": "PhysicalObject"
+},
+{
+"text": "isolator",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace microwave oven <id>": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "microwave oven",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace right hand swing pump chip sensor": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "right hand swing pump",
+"type": "PhysicalObject"
+},
+{
+"text": "swing pump",
+"type": "PhysicalObject"
+},
+{
+"text": "pump",
+"type": "PhysicalObject"
+},
+{
+"text": "chip sensor",
+"type": "PhysicalObject"
+},
+{
+"text": "sensor",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 4,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+},
+{
+"head": 2,
+"tail": 5,
+"type": "hasPart"
+},
+{
+"head": 4,
+"tail": 5,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace seized air conditioner control cable": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "seized",
+"type": "State"
+},
+{
+"text": "air conditioner",
+"type": "PhysicalObject"
+},
+{
+"text": "control cable",
+"type": "PhysicalObject"
+},
+{
+"text": "cable",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace shorted diode RPC <num>": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "shorted",
+"type": "State"
+},
+{
+"text": "diode",
+"type": "PhysicalObject"
+},
+{
+"text": "RPC",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace steering pilot valve covers": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "steering",
+"type": "PhysicalObject"
+},
+{
+"text": "pilot valve covers",
+"type": "PhysicalObject"
+},
+{
+"text": "valve covers",
+"type": "PhysicalObject"
+},
+{
+"text": "covers",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "isA"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace travel warning beacon": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "travel warning beacon",
+"type": "PhysicalObject"
+},
+{
+"text": "beacon",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace unserviceable grease distributor": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "unserviceable",
+"type": "State"
+},
+{
+"text": "grease distributor",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace unserviceable chip indicators": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "unserviceable",
+"type": "State"
+},
+{
+"text": "chip indicators",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace unserviceable ignition switch": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "unserviceable",
+"type": "State"
+},
+{
+"text": "ignition switch",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|replace unserviceable transmission screen and magnet": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "transmission",
+"type": "PhysicalObject"
+},
+{
+"text": "screen",
+"type": "PhysicalObject"
+},
+{
+"text": "magnet",
+"type": "PhysicalObject"
+},
+{
+"text": "unserviceable",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 4,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+},
+{
+"head": 1,
+"tail": 3,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replaced voltage regulator": {
+"entities": [
+{
+"text": "replaced",
+"type": "Activity"
+},
+{
+"text": "voltage regulator",
+"type": "PhysicalObject"
+},
+{
+"text": "regulator",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|replace cyclone boot": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "cyclone boot",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|reseal left hand cabin door frame": {
+"entities": [
+{
+"text": "reseal",
+"type": "Activity"
+},
+{
+"text": "left hand",
+"type": "PhysicalObject"
+},
+{
+"text": "cabin door",
+"type": "PhysicalObject"
+},
+{
+"text": "door",
+"type": "PhysicalObject"
+},
+{
+"text": "frame",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|reseal non-return valve": {
+"entities": [
+{
+"text": "reseal",
+"type": "Activity"
+},
+{
+"text": "non-return valve",
+"type": "PhysicalObject"
+},
+{
+"text": "non-return",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|reset auxilliary supply circuit breaker and booted computer": {
+"entities": [
+{
+"text": "reset",
+"type": "Activity"
+},
+{
+"text": "auxilliary supply circuit breaker",
+"type": "PhysicalObject"
+},
+{
+"text": "booted computer",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|reset diode": {
+"entities": [
+{
+"text": "reset",
+"type": "Activity"
+},
+{
+"text": "diode",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|resistor cabling to be replaced": {
+"entities": [
+{
+"text": "replaced",
+"type": "Activity"
+},
+{
+"text": "cabling",
+"type": "PhysicalObject"
+},
+{
+"text": "resistor",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|rework starter cables warranty": {
+"entities": [
+{
+"text": "rework",
+"type": "Activity"
+},
+{
+"text": "starter cables",
+"type": "PhysicalObject"
+},
+{
+"text": "cables",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|rock breaker cracked": {
+"entities": [
+{
+"text": "rock breaker",
+"type": "PhysicalObject"
+},
+{
+"text": "cracked",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|rock breaker in bucket cracked at base": {
+"entities": [
+{
+"text": "rock breaker",
+"type": "PhysicalObject"
+},
+{
+"text": "bucket",
+"type": "PhysicalObject"
+},
+{
+"text": "cracked",
+"type": "State"
+},
+{
+"text": "base",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 1,
+"type": "contains"
+},
+{
+"head": 0,
+"tail": 3,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|run flushing filters in transmission": {
+"entities": [
+{
+"text": "run",
+"type": "Activity"
+},
+{
+"text": "flushing",
+"type": "Activity"
+},
+{
+"text": "filters",
+"type": "PhysicalObject"
+},
+{
+"text": "transmission",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|run new aerial and replace head unit": {
+"entities": [
+{
+"text": "run",
+"type": "Activity"
+},
+{
+"text": "aerial",
+"type": "PhysicalObject"
+},
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "head unit",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|run new commercial radio aerial cable": {
+"entities": [
+{
+"text": "cable",
+"type": "PhysicalObject"
+},
+{
+"text": "radio aerial",
+"type": "PhysicalObject"
+},
+{
+"text": "run",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 0,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|safety flag missing": {
+"entities": [
+{
+"text": "safety flag",
+"type": "PhysicalObject"
+},
+{
+"text": "missing",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|sample engine oil and inspect filters": {
+"entities": [
+{
+"text": "sample",
+"type": "Activity"
+},
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "inspect",
+"type": "Activity"
+},
+{
+"text": "filters",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "contains"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|sample engine oil and replace oil and filter": {
+"entities": [
+{
+"text": "sample",
+"type": "Activity"
+},
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "filter",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 4,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "contains"
+}
+]
+},
+"qwen3:8b|8|sample transmission oil": {
+"entities": [
+{
+"text": "sample",
+"type": "Activity"
+},
+{
+"text": "transmission",
+"type": "PhysicalObject"
+},
+{
+"text": "oil",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "contains"
+}
+]
+},
+"qwen3:8b|8|<id> replace computer": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "computer",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|<id> fit variable speed drive": {
+"entities": [
+{
+"text": "fit",
+"type": "Activity"
+},
+{
+"text": "variable speed drive",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|<id> replace ground fault relay": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "ground fault",
+"type": "State"
+},
+{
+"text": "relay",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|siren unserviceable": {
+"entities": [
+{
+"text": "siren",
+"type": "PhysicalObject"
+},
+{
+"text": "unserviceable",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|slip ring overgreasing": {
+"entities": [
+{
+"text": "slip ring",
+"type": "PhysicalObject"
+},
+{
+"text": "overgreasing",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|start machine": {
+"entities": [
+{
+"text": "start",
+"type": "Activity"
+},
+{
+"text": "machine",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|start motorvator and set limits": {
+"entities": [
+{
+"text": "start",
+"type": "Activity"
+},
+{
+"text": "motorvator",
+"type": "PhysicalObject"
+},
+{
+"text": "set",
+"type": "Activity"
+},
+{
+"text": "limits",
+"type": "Property"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|troubleshoot smart meter not communicating": {
+"entities": [
+{
+"text": "smart meter",
+"type": "PhysicalObject"
+},
+{
+"text": "not communicating",
+"type": "Process"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|transformer trip": {
+"entities": [
+{
+"text": "transformer",
+"type": "PhysicalObject"
+},
+{
+"text": "trip",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|TV monitor doesn't turn on": {
+"entities": [
+{
+"text": "TV monitor",
+"type": "PhysicalObject"
+},
+{
+"text": "doesn't turn on",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|TV monitor has no signal": {
+"entities": [
+{
+"text": "TV monitor",
+"type": "PhysicalObject"
+},
+{
+"text": "no signal",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|<sensitive> call out Saturday <date> <id>": {
+"entities": [
+{
+"text": "call out",
+"type": "Activity"
+},
+{
+"text": "Saturday",
+"type": "Property"
+},
+{
+"text": "<date>",
+"type": "Property"
+},
+{
+"text": "<sensitive>",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 1,
+"type": "hasProperty"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasProperty"
+}
+]
+},
+"qwen3:8b|8|<sensitive> to repair power supply": {
+"entities": [
+{
+"text": "repair",
+"type": "Activity"
+},
+{
+"text": "power supply",
+"type": "PhysicalObject"
+},
+{
+"text": "<sensitive>",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 2,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|vacuum out slip ring": {
+"entities": [
+{
+"text": "vacuum out",
+"type": "Activity"
+},
+{
+"text": "slip ring",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|voltage regulator fuse fault": {
+"entities": [
+{
+"text": "voltage regulator",
+"type": "PhysicalObject"
+},
+{
+"text": "fuse",
+"type": "PhysicalObject"
+},
+{
+"text": "fault",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 0,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|wash left hand cyclone tube . <sensitive> at <date>": {
+"entities": [
+{
+"text": "wash",
+"type": "Activity"
+},
+{
+"text": "left hand cyclone tube",
+"type": "PhysicalObject"
+},
+{
+"text": "cyclone tube",
+"type": "PhysicalObject"
+},
+{
+"text": "tube",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "isA"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+}
+]
+},
+"qwen3:8b|8|water separator filter leaking see photo": {
+"entities": [
+{
+"text": "water separator filter",
+"type": "PhysicalObject"
+},
+{
+"text": "filter",
+"type": "PhysicalObject"
+},
+{
+"text": "leaking",
+"type": "Process"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "isA"
+},
+{
+"head": 2,
+"tail": 0,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|water separator leaking fuel": {
+"entities": [
+{
+"text": "water separator",
+"type": "PhysicalObject"
+},
+{
+"text": "leaking",
+"type": "Process"
+},
+{
+"text": "fuel",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|weightometer display on trailer unserviceable": {
+"entities": [
+{
+"text": "weightometer",
+"type": "PhysicalObject"
+},
+{
+"text": "display",
+"type": "PhysicalObject"
+},
+{
+"text": "trailer",
+"type": "PhysicalObject"
+},
+{
+"text": "unserviceable",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 0,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|weld stiffener plate to rear breakout fork": {
+"entities": [
+{
+"text": "weld",
+"type": "Activity"
+},
+{
+"text": "stiffener plate",
+"type": "PhysicalObject"
+},
+{
+"text": "rear breakout fork",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 2,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|will not start - batteries unserviceable": {
+"entities": [
+{
+"text": "batteries",
+"type": "PhysicalObject"
+},
+{
+"text": "unserviceable",
+"type": "State"
+},
+{
+"text": "will not start",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|window frame needs repair": {
+"entities": [
+{
+"text": "window",
+"type": "PhysicalObject"
+},
+{
+"text": "frame",
+"type": "PhysicalObject"
+},
+{
+"text": "needs",
+"type": "State"
+},
+{
+"text": "repair",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasAgent"
+}
+]
+},
+"qwen3:8b|8|wiper fuse unserviceable": {
+"entities": [
+{
+"text": "wiper",
+"type": "PhysicalObject"
+},
+{
+"text": "fuse",
+"type": "PhysicalObject"
+},
+{
+"text": "unserviceable",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|replace leaking hydraulic pump seal": {
+"entities": [
+{
+"text": "replace",
+"type": "Activity"
+},
+{
+"text": "leaking",
+"type": "Process"
+},
+{
+"text": "hydraulic pump",
+"type": "PhysicalObject"
+},
+{
+"text": "pump",
+"type": "PhysicalObject"
+},
+{
+"text": "seal",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 4,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 4,
+"type": "hasAgent"
+},
+{
+"head": 2,
+"tail": 3,
+"type": "isA"
+},
+{
+"head": 2,
+"tail": 4,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|hydraulic hose blown on loader , replaced": {
+"entities": [
+{
+"text": "hydraulic",
+"type": "PhysicalObject"
+},
+{
+"text": "hose",
+"type": "PhysicalObject"
+},
+{
+"text": "blown",
+"type": "State"
+},
+{
+"text": "loader",
+"type": "PhysicalObject"
+},
+{
+"text": "replaced",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 0,
+"type": "hasPart"
+},
+{
+"head": 4,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 0,
+"type": "hasPart"
+}
+]
+},
+"qwen3:8b|8|engine overheating , investigate": {
+"entities": [
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "overheating",
+"type": "Process"
+},
+{
+"text": "investigate",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|air conditioner not cold": {
+"entities": [
+{
+"text": "air conditioner",
+"type": "PhysicalObject"
+},
+{
+"text": "not cold",
+"type": "State"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|brake pads worn , replace": {
+"entities": [
+{
+"text": "brake pads",
+"type": "PhysicalObject"
+},
+{
+"text": "worn",
+"type": "State"
+},
+{
+"text": "replace",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|engine oil leak , replaced gasket": {
+"entities": [
+{
+"text": "oil",
+"type": "PhysicalObject"
+},
+{
+"text": "leak",
+"type": "Process"
+},
+{
+"text": "engine",
+"type": "PhysicalObject"
+},
+{
+"text": "gasket",
+"type": "PhysicalObject"
+}
+],
+"relations": [
+{
+"head": 1,
+"tail": 2,
+"type": "hasAgent"
+},
+{
+"head": 1,
+"tail": 0,
+"type": "hasPatient"
+},
+{
+"head": 2,
+"tail": 0,
+"type": "contains"
+},
+{
+"head": 3,
+"tail": 2,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|bucket tooth missing , replace": {
+"entities": [
+{
+"text": "bucket",
+"type": "PhysicalObject"
+},
+{
+"text": "tooth",
+"type": "PhysicalObject"
+},
+{
+"text": "missing",
+"type": "State"
+},
+{
+"text": "replace",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 0,
+"tail": 1,
+"type": "hasPart"
+},
+{
+"head": 2,
+"tail": 1,
+"type": "hasPatient"
+},
+{
+"head": 3,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+},
+"qwen3:8b|8|radiator hose leaking , change out": {
+"entities": [
+{
+"text": "radiator",
+"type": "PhysicalObject"
+},
+{
+"text": "hose",
+"type": "PhysicalObject"
+},
+{
+"text": "leaking",
+"type": "Process"
+},
+{
+"text": "change out",
+"type": "Activity"
+}
+],
+"relations": [
+{
+"head": 2,
+"tail": 1,
+"type": "hasAgent"
+},
+{
+"head": 1,
+"tail": 0,
+"type": "hasPart"
+},
+{
+"head": 3,
+"tail": 1,
+"type": "hasPatient"
+}
+]
+}
+}
