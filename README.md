@@ -42,12 +42,18 @@ node tests/browser_test.js    # the details page: real clicks in headless Chrome
 ```
 
 ## Results (108 expert-annotated test records)
-| Method | Entity F1 | Relation F1 | Fully correct | Time / record |
+| Method | Entity P / R / F1 | Relation P / R / F1 | Fully correct | Time / record |
 |---|---|---|---|---|
-| Dictionary + rules | 72.2 | 25.8 | 6 | <1 ms |
-| Logistic regression | 75.5 | 42.9 | 24 | 1 ms |
-| Logistic regression + 7,000 silver | 84.9 | 61.2 | 40 | 1 ms |
-| Qwen3 8B, 8 retrieved examples | 83.0 | 52.9 | 44 | 2.5 s |
+| Dictionary + rules | 89.4 / 60.5 / 72.2 | 41.1 / 18.8 / 25.8 | 6 / 108 | <1 ms |
+| Logistic regression | 73.4 / 77.8 / 75.5 | 37.8 / 49.6 / 42.9 | 24 / 108 | 1 ms |
+| Logistic regression + 7,000 silver | 83.8 / 86.2 / 84.9 | 56.0 / 67.5 / 61.2 | 40 / 108 | 1 ms |
+| Qwen3 8B, 8 retrieved examples | 82.4 / 83.6 / 83.0 | 52.1 / 53.8 / 52.9 | 44 / 108 | 2.5 s |
+
+- Scores are micro-averaged. An entity counts only if its boundaries and type both match; a relation counts if its type
+  and the boundaries of both entities match. "Fully correct" means every entity and relation of the record is right.
+- The examples shown to Qwen3 come only from the training records.
+- With 108 test records, small gaps between methods should not be read as a clear win.
+- Full numbers, including scores per type and error kinds, are in `results/results.json`.
 
 ## Layout
 - `maintkg/data.py`: loading and the dataset's published split (train 860 / dev 108 / test 108)
