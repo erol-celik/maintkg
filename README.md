@@ -5,13 +5,22 @@ Group project for a data mining course.
 Short technician notes ("replace blown implement hose") are turned into entities (equipment, states, processes,
 activities, properties) and relations between them. A knowledge graph is built from 8,076 real work orders; a new
 note is placed in that graph, with what was done before and the most similar past work orders. Three extraction
-methods are measured on 108 expert-annotated test records.
+methods (four setups) are measured on 108 expert-annotated test records.
 
 ![Map of 8,076 maintenance notes](docs/images/map.png)
 
 A new note is placed in the graph and answered from past work:
 
 ![A new note linked to earlier repairs](docs/images/note.png)
+
+## Setup
+Python 3.10+ is needed. Node.js and Chrome are only for the browser tests.
+```
+git clone https://github.com/erol-celik/maintkg.git
+cd maintkg
+pip install -r requirements.txt
+ollama pull qwen3:8b          # optional, for the local LLM
+```
 
 ## Run
 ```
@@ -26,7 +35,7 @@ text needs `python demo.py`.
 python experiments.py         # results/results.json, results/test_predictions.json (LLM answers cached)
 python -m maintkg.graph       # web/data/graph.json
 python -m maintkg.site        # web/data/*.json, offline bundle (add --examples to recompute the example notes)
-python -m pytest tests -q     # unit tests
+python -m pytest tests -q     # unit tests (pip install pytest)
 python -m maintkg.map         # web/data/map.json (layout of the map)
 node tests/map_test.js        # the map: real mouse and keyboard in headless Chrome (demo.py must be running)
 node tests/browser_test.js    # the details page: real clicks in headless Chrome (demo.py must be running)
@@ -54,7 +63,7 @@ node tests/browser_test.js    # the details page: real clicks in headless Chrome
 - `docs/TASARIM.md`: design notes (Turkish)
 
 ## Data
-MaintIE (Bikaun et al., LREC-COLING 2024), MIT licence, see `data/MAINTIE_LICENSE.md`.
+MaintIE (Bikaun et al., LREC-COLING 2024), MIT license, see `data/MAINTIE_LICENSE.md`.
 Hyper-parameters were chosen on the dev set; the test records are never used for training or tuning.
 
 The bundled IBM Plex fonts are under the SIL Open Font License 1.1.
